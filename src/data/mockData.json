@@ -1,0 +1,24 @@
+{
+  "structure": [
+    {
+      "id": 1,
+      "name": "Documents",
+      "type": "folder",
+      "open": false,
+      "children": [
+        { "id": 2, "name": "Resume.txt", "type": "file", "content": "My Resume..." },
+        { "id": 3, "name": "Notes.txt", "type": "file", "content": "Some notes..." },
+        { "id": 4, "name": "Notes.txt", "type": "file", "content": "Some notes..." }
+
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Pictures",
+      "type": "folder",
+      "open": false,
+      "children": []
+    }
+  ]
+}
+
